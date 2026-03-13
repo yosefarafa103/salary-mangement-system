@@ -1,10 +1,10 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import BodyContent from "./components/BodyContent";
+import Home from "./_components/Home";
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route index path="/" element={<BodyContent />} />
+        <Route index path="/" element={<Home />} />
       </Routes>
     </BrowserRouter>
   );
